@@ -1,0 +1,11 @@
+import { chromium } from "playwright";
+
+async function scrapeMenu(url) {
+  console.log("==FOOD MENU BUILD==");
+  // rows will go here
+
+  console.log("\n==FOOD MODIFIERS==");
+  // mod rows will go here
+}
+
+scrapeMenu(process.argv[2]);
